@@ -40,8 +40,5 @@
     "vercel": "^29.1.1",
     "vite": "7.1.7",
     "vite-tsconfig-paths": "^4.2.1"
-  },
-  "dependencies": {
-    "nodemailer": "^7.0.9"
   }
 }

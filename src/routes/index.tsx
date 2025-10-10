@@ -1,26 +1,26 @@
 import { $, component$, useSignal } from "@builder.io/qwik";
-import { server$, type DocumentHead } from "@builder.io/qwik-city";
-import { transporter } from "~/lib/utils/nodemailer";
+import { type DocumentHead } from "@builder.io/qwik-city";
+// import { transporter } from "~/lib/utils/nodemailer";
 import { addons, plans } from "~/price.data";
 
-const sendemail = server$(async function (
-  name: string,
-  email: string,
-  text: string
-) {
-  try {
-    const respon = transporter.sendMail({
-      from: '"Maddison Foo Koch" <maddison53@ethereal.email>',
-      to: email,
-      subject: `Hello ✔ ${name}`,
-      text, // plain‑text body
-      // html: "<b>Hello world?</b>", // HTML body
-    });
-    return (await respon).response;
-  } catch (error) {
-    return JSON.stringify(error);
-  }
-});
+// const sendemail = server$(async function (
+//   name: string,
+//   email: string,
+//   text: string
+// ) {
+//   try {
+//     const respon = transporter.sendMail({
+//       from: '"Maddison Foo Koch" <maddison53@ethereal.email>',
+//       to: email,
+//       subject: `Hello ✔ ${name}`,
+//       text, // plain‑text body
+//       // html: "<b>Hello world?</b>", // HTML body
+//     });
+//     return (await respon).response;
+//   } catch (error) {
+//     return JSON.stringify(error);
+//   }
+// });
 
 export default component$(() => {
   const name = useSignal<string | undefined>(undefined);
@@ -194,13 +194,13 @@ export default component$(() => {
             class="btn primary"
             type="button"
             onClick$={$(async () => {
-              if (!name.value && !email.value && !text.value) return;
-              const response = await sendemail(
-                name.value as string,
-                email.value as string,
-                text.value as string
-              );
-              alert(response);
+              // if (!name.value && !email.value && !text.value) return;
+              // const response = await sendemail(
+              //   name.value as string,
+              //   email.value as string,
+              //   text.value as string
+              // );
+              // alert(response);
             })}
           >
             Надіслати запит
