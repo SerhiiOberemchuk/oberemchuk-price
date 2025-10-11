@@ -8,7 +8,7 @@ export const server = {
     input: z.object({
       name: z.string(),
       email: z.string(),
-      //   text: z.string(),
+      message: z.string(),
     }),
     handler: async (input) => {
       try {
@@ -16,7 +16,7 @@ export const server = {
           from: '"Maddison Foo Koch" <maddison53@ethereal.email>',
           to: "serhiioberemchuk@gmail.com",
           subject: `Повідомлення з сайту від ${input.name} (${input.email})`,
-          // text: input.text,
+          text: input.message,
         });
         return { success: true, input };
       } catch (error) {

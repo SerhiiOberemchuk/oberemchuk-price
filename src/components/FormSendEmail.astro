@@ -1,12 +1,10 @@
 ---
-import { actions, isInputError } from "astro:actions";
+// import { actions } from "astro:actions";
 
-const result = Astro.getActionResult(actions.send_email);
-if (result?.data) {
-  console.log("Email sent successfully", result);
-}
-
-const inputErrors = isInputError(result?.error) ? result.error.fields : {};
+// const result = Astro.getActionResult(actions.send_email);
+// if (result?.data) {
+//   console.log("Email sent successfully", result);
+// }
 ---
 
 <script>
@@ -23,8 +21,8 @@ const inputErrors = isInputError(result?.error) ? result.error.fields : {};
 <section id="contact" class="container contact">
   <h2>Готові розпочати?</h2>
   <p>Опишіть коротко задачу — відповім з пропозицією та термінами.</p>
-  {result?.data && <p>{result.data}</p>}
-  {result?.error && <p>{result.error}</p>}
+  <!-- {result?.data && <p>{result.data}</p>}
+  {result?.error && <p>{result.error}</p>} -->
   <form class="form">
     <div class="fields">
       <input
@@ -44,12 +42,12 @@ const inputErrors = isInputError(result?.error) ? result.error.fields : {};
       />
       <!-- {inputErrors.email && <p id="error">{inputErrors.email.join(",")}</p>} -->
     </div>
-    <!-- <textarea
+    <textarea
       name="message"
       placeholder="Опишіть проєкт…"
       rows={5}
       required
-      transition:persist></textarea> -->
+      transition:persist></textarea>
     <button class="btn primary" type="submit"> Надіслати запит </button>
   </form>
   <p class="micro">
