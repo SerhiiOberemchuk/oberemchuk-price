@@ -1,11 +1,12 @@
 ---
 // import Welcome from '../components/Welcome.astro';
+import FormSendEmail from '../components/FormSendEmail.astro';
 import { addons, plans } from '../data/price.data';
 import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout>
-	<!-- <Welcome /> -->
+	
 	 <header class="container hero">
         <div class="badge"> · Web Development</div>
         <h1>
@@ -26,18 +27,7 @@ import Layout from '../layouts/Layout.astro';
         </div>
       </header>
 
-      {/* <section class="container toggle">
-        <span class={yearly.value ? "muted" : ""}>Разово</span>
-        <button
-          type="button"
-          aria-label="Перемкнути режим ціноутворення"
-          class={"switch" + (yearly.value ? " on" : "")}
-          onClick$={() => (yearly.value = !yearly.value)}
-        >
-          <span class="knob" />
-        </button>
-        <span class={!yearly.value ? "muted" : ""}>Пакет (зі знижкою)</span>
-      </section> */}
+  
 
       <section id="pricing" class="container grid">
         {plans.map((p) => (
@@ -136,58 +126,13 @@ import Layout from '../layouts/Layout.astro';
         </details>
       </section>
 
-      <section id="contact" class="container contact">
-        <h2>Готові розпочати?</h2>
-        <p>Опишіть коротко задачу — відповім з пропозицією та термінами.</p>
-
-        <form
-          class="form"
-          // method="post" action="api/send-email"
-        >
-          <div class="fields">
-            <input
-              name="name"
-              type="text"
-             
-              placeholder="Ваше ім’я"
-              required
-            />
-            <input
-              name="email"
-              type="email"
-            
-              placeholder="Email"
-              required
-            />
-          </div>
-          <textarea
-           
-            name="message"
-            placeholder="Опишіть проєкт…"
-            rows={5}
-            required
-          />
-          <button
-            class="btn primary"
-            type="button"
-           
-          >
-            Надіслати запит
-          </button>
-        </form>
-        <p class="micro">
-          Або напишіть напряму:{" "}
-          <a href="mailto:serhiioberemchuk@gmail.com">
-            serhiioberemchuk@gmail.com
-          </a>
-        </p>
-      </section>
+      <FormSendEmail/>
 
       <footer class="container footer">
         <p>© {new Date().getFullYear()} · Сергій Оберемчук</p>
       </footer>
 </Layout>
-<style scoped>
+<style is:global>
 	:root {
   --bg: #0b0c10;
   --card: #12141a;
