@@ -1,0 +1,59 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { company } from '../../data/siteContent';
+import '../content/content.css';
+
+interface Props {
+	title: string;
+	description: string;
+	canonical: string;
+	heroTitle: string;
+	intro: string;
+	services: string[];
+}
+
+const { title, description, canonical, heroTitle, intro, services } = Astro.props;
+
+const jsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'Service',
+	name: title,
+	description,
+	areaServed: 'Kyiv',
+	provider: {
+		'@type': 'LocalBusiness',
+		name: company.name,
+		telephone: company.phone,
+		address: company.address
+	}
+};
+---
+
+<Layout title={`${title} | ${company.name}`} description={description} canonical={canonical} jsonLd={jsonLd}>
+	<main class="content-page">
+		<section class="content-hero">
+			<p class="eyebrow">Kyiv Local Service</p>
+			<h1>{heroTitle}</h1>
+			<p class="lead">{intro}</p>
+			<div class="cta-row">
+				<a href={company.phoneHref}>Call {company.phone}</a>
+				<a href="/">Back to homepage</a>
+			</div>
+		</section>
+
+		<section class="content-grid">
+			<article class="content-card">
+				<h2>What is included</h2>
+				<ul>
+					{services.map((item) => <li>{item}</li>)}
+				</ul>
+			</article>
+			<article class="content-card">
+				<h2>Visit the studio</h2>
+				<p>{company.address}</p>
+				<p>{company.locationNote}</p>
+				<p>{company.hours}</p>
+			</article>
+		</section>
+	</main>
+</Layout>

@@ -1,0 +1,47 @@
+---
+import { company } from '../../data/siteContent';
+---
+
+<footer class="site-footer panel">
+	<div class="footer-brand">
+		<a class="brand" href="/">
+			<span class="brand-mark"></span>
+			<span class="brand-lockup">
+				<strong>{company.name}</strong>
+				<small>{company.tagline}</small>
+			</span>
+		</a>
+		<h2 class="footer-title">Premium smartphone repair for Kyiv clients who want a cleaner standard.</h2>
+		<p>
+			Premium smartphone repair in Kyiv for walk-in clients, business devices, and customers who
+			want a cleaner, faster, more reliable service standard.
+		</p>
+	</div>
+	<div class="footer-col">
+		<span class="kicker">Visit</span>
+		<strong class="footer-label">Studio address</strong>
+		<p>{company.address}</p>
+		<strong class="footer-label">Landmark</strong>
+		<p>{company.locationNote}</p>
+	</div>
+	<div class="footer-col">
+		<span class="kicker">Contact</span>
+		<strong class="footer-label">Direct lines</strong>
+		<a href={company.phoneHref}>{company.phone}</a>
+		<a href={company.emailHref}>{company.email}</a>
+		<strong class="footer-label">Working hours</strong>
+		<p>{company.hours}</p>
+	</div>
+	<div class="footer-col">
+		<span class="kicker">Service</span>
+		<a href="/screen-repair-kyiv">Screen repair</a>
+		<a href="/battery-replacement-kyiv">Battery replacement</a>
+		<a href="/iphone-repair-kyiv">iPhone repair</a>
+	</div>
+	<div class="footer-col">
+		<span class="kicker">Information</span>
+		<a href="/kyiv-phone-repair">Kyiv phone repair</a>
+		<a href="/privacy-policy">Privacy Policy</a>
+		<a href="/terms-of-service">Terms of Service</a>
+	</div>
+</footer>

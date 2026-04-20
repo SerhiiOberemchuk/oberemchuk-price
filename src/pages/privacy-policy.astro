@@ -1,0 +1,37 @@
+---
+import Layout from '../layouts/Layout.astro';
+import '../components/content/content.css';
+
+const canonical = 'https://circuitclinic.ua/privacy-policy';
+---
+
+<Layout
+	title="Privacy Policy | Circuit Clinic"
+	description="Privacy Policy for Circuit Clinic, premium phone repair studio in Kyiv."
+	canonical={canonical}
+>
+	<main class="content-page narrow">
+		<section class="content-card">
+		<h1>Privacy Policy</h1>
+		<p>
+			Circuit Clinic collects customer contact details, device information, and repair-related
+			requests only for the purpose of processing service inquiries, handling repair jobs, and
+			providing support after service.
+		</p>
+		<p>
+			We may store your name, phone number, email address, device model, and repair history to
+			process diagnostics, warranty cases, and business communication. We do not sell customer
+			data to third parties.
+		</p>
+		<p>
+			Repair data and contact requests are handled by authorized staff only. If you contact us
+			through the website form, your message is transmitted to the service desk email inbox for
+			intake processing.
+		</p>
+		<p>
+			To request deletion or correction of your personal data, contact the studio directly at
+			hello@circuitclinic.ua.
+		</p>
+		</section>
+	</main>
+</Layout>
