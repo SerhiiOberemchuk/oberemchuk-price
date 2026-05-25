@@ -1,0 +1,32 @@
+﻿{
+  "OrganicProducts": "Katalog produktów",
+  "Category1": {
+    "0": "Sezonowa selekcja",
+    "1": "Jagody",
+    "2": "Linia mleczna",
+    "3": "Świeże desery",
+    "4": "Warzywa"
+  },
+  "Category2": {
+    "0": "Warzywa od producentów",
+    "1": "Sery",
+    "2": "Leśne owoce",
+    "3": "Herbaty ziołowe",
+    "4": "Mrożone miksy"
+  },
+  "Description1": {
+    "0": "Zestaw startowy pokazujący strukturę katalogu",
+    "1": "Borówki do śniadań, deserów i zdrowych przekąsek",
+    "2": "Mleko z krótką drogą dostawy i prostym składem",
+    "3": "Truskawki jako sezonowy akcent w domowej kuchni",
+    "4": "Ogórki do letnich sałatek i codziennego koszyka"
+  },
+  "Description2": {
+    "0": "Chrupiące produkty lokalnych twórców w katalogu demo",
+    "1": "Sery o różnych teksturach do zestawów degustacyjnych",
+    "2": "Jeżyny do smoothie, wypieków i letnich dań",
+    "3": "Mieszanki ziołowe na spokojny wieczorny rytuał",
+    "4": "Miks jagodowy zachowujący sezonowy smak na dłużej"
+  },
+  "Quality": "Demo selection"
+}

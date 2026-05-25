@@ -1,0 +1,17 @@
+.swiper-first {
+  .swiper-pagination {
+    bottom: 11.34%;
+    // bottom: 80px;
+
+    .swiper-pagination-bullet {
+      width: 8px;
+      height: 8px;
+      background-color: var(--secondary-brown-300);
+    }
+    .swiper-pagination-bullet-active {
+      width: 10px;
+      height: 10px;
+      background-color: var(--secondary-brown-500);
+    }
+  }
+}

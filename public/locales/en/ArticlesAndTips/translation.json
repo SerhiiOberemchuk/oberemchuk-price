@@ -1,0 +1,9 @@
+﻿{
+  "title": "Journal",
+  "firstArticle": "How to make a product catalog clear from the first screen",
+  "secondArticle": "5 UX choices for a seasonal food service",
+  "thirdArticle": "Why maker storytelling builds brand trust",
+  "firstArticleText": "In this demo case, the catalog does not try to show everything at once. It groups products into familiar categories, uses short descriptions, and leaves enough visual space for images. This makes the interface feel like a curated selection rather than a heavy product database. As a portfolio piece, it demonstrates information architecture, sliders, cards, and responsive states.",
+  "secondArticleText": "A food service needs simple flows: seeing categories quickly, understanding the quality of the selection, moving to editorial content, opening details in a modal, and staying comfortable on mobile. Verde Market combines these scenarios in one landing experience: the hero sets the tone, the catalog shows the offer, the map adds context, and the footer frames it as a demo product.",
+  "thirdArticleText": "A brand that only lists products can feel generic. When it shows makers, regions, and selection principles, it creates trust. That is why this concept includes a map, maker logos, and journal entries. They are not a real database; they are a portfolio demonstration of content strategy for a lifestyle and food-commerce product."
+}

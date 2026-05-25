@@ -1,0 +1,42 @@
+.active {
+    position: relative;
+}
+
+.active::after {
+    pointer-events: none;
+    content: '';
+    display: block;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -12px;
+    height: 3px;
+    background-color: var(--primary-green-300);
+    border-bottom-left-radius: 2px;
+    border-bottom-right-radius: 2px;
+    transform: scaleX(1);
+    transition: all 0.3s ease-in-out;
+}
+
+.scrollsButtonsGeneral {
+    background-color: rgba(250, 247, 246, 0.8);
+    transition: background-color 0.3s ease-in-out;
+}
+
+.scrollsButtonsGeneral:hover {
+    background-color: var(--grey-50);
+}
+
+.swiperIcon {
+    width: 24px;
+    height: 24px;
+}
+
+.swiperIcon path {
+    fill: var(--secondary-brown-600);
+    transition: fill 0.3s ease-in-out;
+}
+
+.scrollsButtonsGeneral:hover .swiperIcon path {
+    fill: var(--grey-600);
+}

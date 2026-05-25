@@ -1,0 +1,9 @@
+﻿{
+  "title": "Magazyn",
+  "firstArticle": "Jak sprawić, by katalog był jasny od pierwszego ekranu",
+  "secondArticle": "5 decyzji UX dla sezonowej platformy spożywczej",
+  "thirdArticle": "Dlaczego historie producentów budują zaufanie do marki",
+  "firstArticleText": "W tym demo katalog nie próbuje pokazać wszystkiego naraz. Grupuje produkty w znane kategorie, używa krótkich opisów i zostawia miejsce na zdjęcia. Dzięki temu interfejs wygląda jak świadoma selekcja, a nie ciężki zbiór produktów. Jako case portfolio pokazuje architekturę informacji, slidery, karty i responsywne stany.",
+  "secondArticleText": "Platforma spożywcza potrzebuje prostych ścieżek: szybkie kategorie, jasna jakość selekcji, przejście do treści redakcyjnych, szczegóły w modalu i wygoda na mobile. Verde Market łączy te scenariusze w jednym landing page: hero buduje nastrój, katalog pokazuje ofertę, mapa dodaje kontekst, a stopka zamyka całość jako produkt demo.",
+  "thirdArticleText": "Marka, która tylko wyświetla produkty, może wyglądać generycznie. Gdy pokazuje producentów, regiony i zasady selekcji, buduje zaufanie. Dlatego w tej koncepcji są mapa, logo producentów i wpisy magazynowe. Nie jest to realny zestaw danych, lecz demonstracja strategii treści dla produktu lifestyle i food-commerce."
+}

@@ -1,0 +1,102 @@
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 24px;
+  background-color: #b48b7f80;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  overflow-y: auto;
+
+  @media (max-width: 576px) {
+    padding: 12px;
+  }
+}
+
+.articleContent {
+  display: flex;
+  flex-direction: row;
+
+  @media (max-width: 900px) {
+    flex-direction: column;
+  }
+}
+
+.modal {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 56px 32px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  max-width: 1200px;
+  width: min(100%, 1200px);
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  position: relative;
+
+  @media (max-width: 900px) {
+    width: min(100%, 704px);
+  }
+
+  @media (max-width: 576px) {
+    max-height: calc(100vh - 24px);
+    padding: 48px 16px;
+  }
+}
+
+.modalImg {
+  width: min(44vw, 520px);
+  flex: 0 0 auto;
+  border-radius: 16px;
+  object-fit: cover;
+
+  @media (max-width: 900px) {
+    width: 100%;
+    max-height: 500px;
+  }
+
+  @media (max-width: 576px) {
+    max-height: 360px;
+  }
+}
+
+.modalCloseBtn {
+  position: absolute;
+  top: 37px;
+  right: 37px;
+  background: none;
+}
+
+.articleText {
+  padding-left: 14px;
+
+  @media (max-width: 900px) {
+    padding-left: 0;
+    padding-top: 24px;
+  }
+}
+
+.modalTitle {
+  font-family: var(--second-family);
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.modalContent {
+  font-family: var(--second-family);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.44;
+}
+
+.modalDate {
+  font-family: var(--second-family);
+  color: var(--secondary-brown-600);
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 24px;
+}

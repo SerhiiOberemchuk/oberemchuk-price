@@ -1,9 +1,0 @@
----
-import ServicePage from '../components/services/ServicePage.astro';
-import { servicePages } from '../data/siteContent';
-
-const page = servicePages.find((item) => item.slug === 'iphone-repair-kyiv')!;
-const canonical = `https://circuitclinic.ua/${page.slug}`;
----
-
-<ServicePage {...page} canonical={canonical} />

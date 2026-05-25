@@ -1,0 +1,119 @@
+.heroSection {
+  margin-bottom: 139px;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  width: 100%;
+}
+
+.mainImage {
+  width: 100%;
+  z-index: 0;
+}
+.bottomImage {
+  z-index: 1;
+  position: absolute;
+  bottom: -59px;
+  width: 100%;
+  pointer-events: none;
+}
+.heroTextBox {
+  z-index: 1;
+  position: absolute;
+  top: 200px;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  padding: 0 16px;
+  width: 100%;
+  max-width: 420px;
+  @media (min-width: 420px) {
+    top: 300px;
+  }
+  @media (min-width: 768px) {
+    top: 268px;
+    padding: 0;
+    max-width: 530px;
+  }
+  @media (min-width: 1264px) {
+    max-width: 772px;
+  }
+}
+.mainText {
+  padding-bottom: 20px;
+  font-family: var(--font-family);
+  transition: font-family 0.5s ease;
+  font-weight: 400;
+  font-size: 34px;
+  line-height: 124%;
+  text-align: center;
+  color: transparent;
+  background-image: url('../../assets/images/Hero/TextBackground.webp');
+  background-size: 100% auto;
+  background-position: 0px -490px;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  @media (min-width: 768px) {
+    font-size: 44px;
+  }
+  @media (min-width: 1264px) {
+    font-weight: 700;
+    font-size: 70px;
+  }
+}
+.firstSlide {
+  font-family: var(--font5);
+  transition: font-family 0.5s ease;
+}
+.secondText {
+  z-index: 0;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 414px;
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 132%;
+  color: var(--secondary-brown-900);
+  text-align: center;
+  @media (min-width: 768px) {
+    font-size: 20px;
+  }
+}
+
+.customPrevButtonBuner,
+.customNextButtonBuner {
+  position: absolute;
+  z-index: 1;
+  top: 380px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50px;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s ease-in-out;
+  @media (min-width: 768px) {
+    display: flex;
+  }
+}
+
+.customPrevButtonBuner {
+  left: 32px;
+  @media (min-width: 1264px) {
+    left: calc(32px + (100vw - 1264px) / 2);
+  }
+}
+.customNextButtonBuner {
+  right: 32px;
+  transform: rotate(180deg);
+  @media (min-width: 1264px) {
+    right: calc(32px + (100vw - 1264px) / 2);
+  }
+}
+
+.disable {
+  pointer-events: none;
+  opacity: 0.3;
+}

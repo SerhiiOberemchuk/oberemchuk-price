@@ -1,0 +1,49 @@
+.map_container {
+  padding-top: 50px;
+  display: flex;
+  flex-direction: column;
+  // justify-content: center;
+  // align-items: center;
+  // position: relative;
+  h2 {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 120%;
+    color: var(--secondary-brown-950);
+    margin-bottom: 48px;
+  }
+
+  svg {
+    // position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+.swiperContainer {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+.slides {
+  display: flex;
+  justify-content: center;
+}
+
+.nextButtonRegion {
+  transform: rotate(180deg);
+}
+
+.prevButtonRegion,
+.nextButtonRegion {
+  z-index: 1;
+  top: 380px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50px;
+  justify-content: center;
+  align-items: center;
+  transition: 0.3s ease-in-out;
+}

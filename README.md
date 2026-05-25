@@ -1,46 +1,12 @@
-# Astro Starter Kit: Basics
+﻿# Verde Market
 
-```sh
-npm create astro@latest -- --template basics
-```
+Portfolio concept for a fictional organic food catalog built with React, TypeScript, Vite, i18next, Swiper, and SCSS modules.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+The project uses demo content only. It presents a curated food-commerce landing page with localized copy, product sliders, editorial modals, a producer map, responsive navigation, and portfolio-safe placeholder contacts.
 
-## 🚀 Project Structure
+## Scripts
 
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
-
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- `npm run dev` - start the local Vite server
+- `npm run typecheck` - run TypeScript checks
+- `npm run lint` - run ESLint
+- `npm run build` - typecheck and build production assets

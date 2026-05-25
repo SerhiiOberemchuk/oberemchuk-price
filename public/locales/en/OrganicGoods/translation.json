@@ -1,0 +1,32 @@
+﻿{
+  "OrganicProducts": "Product catalog",
+  "Category1": {
+    "0": "Seasonal selection",
+    "1": "Berries",
+    "2": "Dairy line",
+    "3": "Fresh desserts",
+    "4": "Vegetables"
+  },
+  "Category2": {
+    "0": "Farm vegetables",
+    "1": "Cheese",
+    "2": "Forest berries",
+    "3": "Herbal teas",
+    "4": "Frozen mixes"
+  },
+  "Description1": {
+    "0": "A starter set for quickly understanding the catalog structure",
+    "1": "Blueberries for breakfast bowls, desserts, and healthy snacks",
+    "2": "Milk with a short supply path and a clean ingredient story",
+    "3": "Strawberries as a seasonal highlight for home cooking",
+    "4": "Cucumbers for summer salads and everyday baskets"
+  },
+  "Description2": {
+    "0": "Crisp products from local makers in a demo catalog",
+    "1": "Cheeses with different textures for tasting sets",
+    "2": "Blackberries for smoothies, baking, and summer dishes",
+    "3": "Herbal blends for a calm evening ritual",
+    "4": "Berry mix that keeps seasonal flavor available longer"
+  },
+  "Quality": "Demo selection"
+}

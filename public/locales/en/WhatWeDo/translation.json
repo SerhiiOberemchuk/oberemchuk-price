@@ -1,0 +1,11 @@
+﻿{
+  "WhatWeDo": "Concept",
+  "BoldText": "Verde Market imagines a service where customers can discover honest seasonal products and understand who makes them.",
+  "Text": "This is a portfolio case for a food platform with a curated catalog, editorial content, a producer map, and clear navigation. The data is fictional, while the user scenario is close to a real content-driven e-commerce product.",
+  "Button": "Read more",
+  "Farms": "makers",
+  "Lands": "regions",
+  "Workers": "items",
+  "ModalText": "Verde Market is a fictional digital product created as a portfolio case. The concept combines an organic product catalog, stories about local makers, and a simple way to choose seasonal food. The visual language stays warm and natural, while the interface remains structured enough for real product browsing: categories, guidance, supply geography, journal entries, and contacts. The project demonstrates responsive layout work, localization, sliders, modals, SVG icons, a map, and a React/TypeScript component architecture.",
+  "ProjectName": "Verde Market"
+}
